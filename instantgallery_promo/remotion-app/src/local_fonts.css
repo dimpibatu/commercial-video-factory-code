@@ -1,0 +1,87 @@
+/* Self-hosted offline @font-face declarations for Remotion headless & Studio renders */
+/* Fonts mapped from ../public/fonts/*.woff2 */
+
+/* Inter (Variable / Clean Sans) */
+@font-face {
+  font-family: 'Inter';
+  src: url('../public/fonts/font_15.woff2') format('woff2'),
+       url('../public/fonts/font_17.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* EB Garamond Regular (Editorial Serif) */
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('../public/fonts/font_6.woff2') format('woff2'),
+       url('../public/fonts/font_5.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* EB Garamond Italic (Luxury Serif Accent) */
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('../public/fonts/font_13.woff2') format('woff2'),
+       url('../public/fonts/font_9.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Alias Instrument Serif to local EB Garamond fallback when offline */
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('../public/fonts/font_13.woff2') format('woff2'),
+       url('../public/fonts/font_9.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('../public/fonts/font_6.woff2') format('woff2'),
+       url('../public/fonts/font_5.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Plus Jakarta Sans (Variable) */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../public/fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Noto Sans Devanagari (Variable - Hindi + Rupee ₹) */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  src: url('../public/fonts/noto-sans-devanagari-devanagari-wght-normal.woff2') format('woff2'),
+       url('../public/fonts/noto-sans-devanagari-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* JetBrains Mono (Badges, Step Counters, KPIs, Monospace UI) */
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../public/fonts/JetBrainsMono-Regular.woff2') format('woff2');
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../public/fonts/JetBrainsMono-Bold.woff2') format('woff2');
+  font-weight: 600 800;
+  font-style: normal;
+  font-display: swap;
+}
